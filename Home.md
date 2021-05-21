@@ -33,7 +33,7 @@
 - 熟悉常见网络协议Http，Tcp，Udp等协议，并对Quic，KCP等协议有所涉猎
 - 熟悉容器相关技术栈，如Docker，Kubernetes，K3S，Prometheus
 - 掌握基础的数据结构和算法的原理
-- 熟练使用Linux常用命令及工具
+- 熟悉Linux环境下的编程，熟练使用Linux常用命令及工具
 
 ## 项目经验
 
