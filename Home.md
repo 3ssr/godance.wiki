@@ -18,9 +18,9 @@
 
 ## 专业技能
 
-- 熟练使用Golang，Nodejs语言，熟悉Java，Shell，Python等语言
+- 熟练使用 Golang，NodeJs语言，熟悉Java，Shell，Python等语言
 - 熟悉常见网络协议Http，Tcp，Udp等协议，并对Quic，KCP等协议有所涉猎
-- 熟悉容器相关技术栈，如Docker，Kuberntes，K3S，Promethues
+- 熟悉容器相关技术栈，如Docker，Kubernetes，K3S，Prometheus
 - 掌握基础的数据结构和算法的原理
 
 ## 项目经验
