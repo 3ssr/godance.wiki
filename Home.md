@@ -36,9 +36,9 @@
 
 ## 项目经验
 
-### Shadowfox VPN
+### CoolVPN
 
-项目简介：Shadowfox VPN是一款梯子应用，能让用户突破网络封锁，访问受限制的网络资源
+项目简介：CoolVPN 是一款梯子应用，能让用户突破网络封锁，访问受限制的网络资源
 
 所用技术栈：NodeJs，Golang
 
